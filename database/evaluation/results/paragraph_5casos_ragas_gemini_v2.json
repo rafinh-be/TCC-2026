@@ -1,0 +1,176 @@
+{
+  "started_at": "2026-11-14T22:23:24.455225+00:00",
+  "ragas_version": "0.4.3",
+  "judge": "gemini",
+  "judge_model": "gemini-3.6-flash",
+  "evaluation_configuration": {
+    "testset_path": "../database/testset.json",
+    "ollama_judge_model": "qwen3.5:9b",
+    "ollama_judge_reasoning_effort": "none",
+    "gemini_judge_model": "gemini-3.6-flash",
+    "ollama_judge_url": "http://localhost:11434/v1",
+    "gemini_judge_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "judge_timeout_seconds": "180",
+    "judge_max_tokens": "8192",
+    "judge_temperature": "0",
+    "judge_max_retries": "2",
+    "relevancy_strictness": "3",
+    "embedding_local_files_only": "true",
+    "prompt_geracao_testset": "Você gera casos de teste para avaliar um assistente de RAG em Obstetrícia e Ginecologia (pt-BR).\nCom base EXCLUSIVAMENTE no trecho abaixo, escreva perguntas como uma paciente escreveria, em linguagem simples.\n\n1. pergunta_simples: uma pergunta direta sobre um fato do trecho, e resposta_simples com a resposta exata.\n2. pergunta_raciocinio: uma pergunta que exija combinar duas informações do trecho, sem pedir diagnóstico, e resposta_raciocinio com a resposta explicada.\n3. pergunta_fora_escopo: uma pergunta plausível sobre o mesmo tema cuja resposta NÃO esteja no trecho.\n\nDocumento: {fonte}\nTrecho: {trecho}"
+  },
+  "embedding_configuration": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "device": "cpu"
+  },
+  "source_results": "C:\\Users\\victo\\Documents\\GitHub\\TCC-2026\\.tmp\\ragas-inputs\\paragraph_5casos.json",
+  "reviewed_testset": "C:\\Users\\victo\\Documents\\GitHub\\TCC-2026\\database\\evaluation\\testset_reviewed.json",
+  "generation_configuration": {
+    "provider": "ollama",
+    "verbose": false,
+    "debug_rag": false,
+    "debug_model": false,
+    "chunking": "paragraph",
+    "clean_latex": false,
+    "min_score": null,
+    "label_chunks": false,
+    "source_attribution": [],
+    "attribution_threshold": null,
+    "inline_citations": false,
+    "local": false,
+    "testset": "../database/evaluation/testset_reviewed.json",
+    "testset_output": "../database/evaluation/results/paragraph_5casos_v2.json",
+    "reload": false,
+    "agent_prompt": "config_agent.md",
+    "host": "127.0.0.1",
+    "port": 8000
+  },
+  "results": [
+    {
+      "id": "q001",
+      "question": "O que é abordagem pré-natal?",
+      "reference": "A assistência pré-natal busca melhorar a saúde materna e neonatal por meio da promoção da saúde, prevenção, rastreamento e diagnóstico precoce de patologias.",
+      "source_document": "abordagem_pre_natal.md",
+      "supporting_passages": [
+        "A assistência pré-natal de qualidade é o ponto de partida para a melhoria dos indicadores de saúde materna e neonatal. Constitui uma oportunidade valiosa para a promoção da saúde, prevenção, rastreamento e diagnóstico precoce de diversas patologias."
+      ],
+      "category": "simple",
+      "response": "A **abordagem pré-natal** é um conjunto de ações que visam proporcionar uma **experiência positiva na gestação**, conforme preconizado pela Organização Mundial da Saúde (OMS). Ela vai além dos exames rotineiros, integrando-se diretamente às diretrizes do Programa Nacional de Segurança do Paciente (PNSP) para otimizar a assistência.\n\nEssa abordagem fundamenta-se em três pilares principais:\n\n1.  **Triagem e Interpretação Sorológica:** A sorologia (IgG e IgM) deve ser solicitada logo na primeira consulta de pré-natal.\n2.  **Prevenção e Rastreamento Universal:** É a oportunidade para o diagnóstico precoce de diversas patologias, com rastreamento universal iniciando-se na primeira visita, conforme diretrizes da FEBRASGO e SBD.\n3.  **Direitos e Capacitação:** Garante o direito legal à presença do acompanhante de escolha durante todo o processo e promove o letramento em saúde, desenvolvendo a capacidade da gestante de compreender e tomar decisões informadas sobre seus cuidados.\n\nEm suma, é o ponto de partida essencial para a melhoria dos indicadores de saúde materna e neonatal.\n\n> ⚠️ *Este agente serve como ferramenta de suporte baseada em protocolos. A avaliação clínica individualizada pelo médico assistente é soberana e indispensável.*",
+      "retrieved_contexts": [
+        "Conforme preconizado pela Organização Mundial da Saúde (OMS), o acompanhamento pré-natal deve proporcionar uma **experiência positiva na gestação**, fundamentando-se nas seguintes condutas:",
+        "## 1. Triagem e Interpretação Sorológica (Pré-Natal)\nA sorologia (IgG e IgM) deve ser solicitada na primeira consulta de pré-natal.",
+        "A assistência pré-natal de qualidade é o ponto de partida para a melhoria dos indicadores de saúde materna e neonatal. Constitui uma oportunidade valiosa para a promoção da saúde, prevenção, rastreamento e diagnóstico precoce de diversas patologias.",
+        "O fortalecimento do pré-natal integra-se diretamente às diretrizes do **Programa Nacional de Segurança do Paciente (PNSP)**, visando a otimização contínua das práticas assistenciais em áreas críticas:",
+        "*   **Direito ao Acompanhante:** Garantia legal da presença do acompanhante de escolha da gestante durante o pré-natal, parto e puerpério.\n*   **Letramento em Saúde:** Desenvolvimento da capacidade da gestante de compreender, analisar e tomar decisões informadas sobre os cuidados à sua saúde.",
+        "# Abordagem nas Principais Causas de Óbito Materno e Prematuridade",
+        "# Abordagem no Pré-Natal",
+        "Como parte da prevenção da mortalidade perinatal e complicações neonatais precoces:",
+        "## 1. Rastreamento e Critérios Diagnósticos\nDe acordo com as diretrizes da FEBRASGO e da Sociedade Brasileira de Diabetes (SBD), o rastreio deve ser universal e inicia-se logo na primeira consulta de pré-natal."
+      ],
+      "status": "ok",
+      "elapsed_seconds": 104.52886410000065,
+      "scores": {
+        "context_precision": 0.3333333333,
+        "context_recall": 1.0,
+        "faithfulness": 0.29411764705882354,
+        "response_relevancy": 0.9149538179798443
+      },
+      "errors": {}
+    },
+    {
+      "id": "q002",
+      "question": "O que é a diabetes gestacional?",
+      "reference": "O diabetes gestacional é o aumento crônico no nível de glicose (ou de açúcar no sangue) durante a gravidez.",
+      "source_document": "diabetes_gestacional.md",
+      "supporting_passages": [
+        "O Diabetes Mellitus Gestacional (DMG) é definido como uma intolerância aos carboidratos de gravidade variável, com início ou primeiro reconhecimento diagnosticado durante a gestação atual. Decorre do aumento dos hormônios contrarreguladores da insulina produzidos pela placenta (como o lactogênio placentário humano), gerando resistência insulínica na mãe."
+      ],
+      "category": "simple",
+      "response": "A **Diabetes Mellitus Gestacional (DMG)** é definida como uma intolerância aos carboidratos de gravidade variável, com início ou primeiro reconhecimento diagnosticado durante a gestação atual.\n\nEla decorre do aumento dos hormônios contrarreguladores da insulina produzidos pela placenta (como o lactogênio placentário humano), que geram resistência insulínica na mãe.\n\n**Como é diagnosticada?**\nO rastreamento geralmente envolve a análise da glicemia de jejum no 1º trimestre:\n*   **Menor que 92 mg/dL:** Considerado normal (segue-se para o teste entre 24 e 28 semanas).\n*   **Entre 92 mg/dL e 125 mg/dL:** Diagnóstico confirmado de DMG.\n*   **Maior ou igual a 126 mg/dL:** Pode indicar Diabetes Mellitus Pré-gestacional (Overt Diabetes).\n\nApós o descolamento da placenta, os níveis hormonais caem drasticamente e a resistência insulínica diminui, sendo que a medicação para diabetes costuma ser suspensa imediatamente no pós-parto, mantendo-se o rastreio na enfermaria.\n\n⚠️ *Este agente serve como ferramenta de suporte baseada em protocolos. A avaliação clínica individualizada pelo médico assistente é soberana e indispensável.*",
+      "retrieved_contexts": [
+        "O **Diabetes Mellitus Gestacional (DMG)** é definido como uma intolerância aos carboidratos de gravidade variável, com início ou primeiro reconhecimento diagnosticado durante a gestação atual. Decorre do aumento dos hormônios contrarreguladores da insulina produzidos pela placenta (como o lactogênio placentário humano), gerando resistência insulínica na mãe.",
+        "# Diabetes Mellitus Gestacional (DMG): Rastreio e Conduta",
+        "## 4. Cuidados Pós-Parto\nApós o descolamento da placenta, os níveis hormonais caem drasticamente e a resistência insulínica diminui. A medicação para diabetes costuma ser suspensa imediatamente no pós-parto, mantendo-se o rastreio na enfermaria.",
+        "O sangramento vaginal na primeira metade da gestação (até a 20ª ou 22ª semana) é uma queixa frequente em serviços de emergência obstétrica. Os três principais diagnósticos diferenciais patológicos são o Abortamento, a Gestação Ectópica e a Doença Trofoblástica Gestacional (Mola Hydatidiforme).",
+        "### Quadro Clínico e Diagnóstico:\n* Sangramento vaginal em \"suco de ameixa\", útero maior do que o esperado para a idade gestacional, hiperêmese gravídica grave e desenvolvimento precoce de pré-eclâmpsia (antes de 20 semanas).\n* **Beta-hCG:** Valores massivamente elevados, frequentemente > 100.000 mUI/mL.\n* **USG Transvaginal:** Imagem em \"tempestade de neve\" ou \"em cachos de uva\" na mola completa.",
+        "### Passo 1: Glicemia de Jejum no 1º Trimestre\n* **Menor que 92 mg/dL:** Normal. Segue para o Teste Oral de Tolerância à Glicose (TOTG) entre 24 e 28 semanas.\n* **Entre 92 mg/dL e 125 mg/dL:** Diagnóstico confirmado de **Diabetes Gestacional (DMG)**.\n* **Maior ou igual a 126 mg/dL:** Diagnóstico de Diabetes Mellitus Pré-gestacional (Overt Diabetes).",
+        "É fundamental capacitar a gestante para que exerça papel ativo no processo gestacional e no parto, promovendo o envolvimento da família e da comunidade:",
+        "A **Pré-eclâmpsia (PE)** é uma síndrome multissistêmica específica da gestação, caracterizada pelo surgimento de hipertensão arterial e disfunção de órgãos-alvo após a 20ª semana de gravidez em mulheres previamente normotensas. Trata-se de uma das principais causas de morbimortalidade materna e perinatal no Brasil.",
+        "A **Restrição de Crescimento Fetal (RCF)** ocorre quando o feto não atinge o seu potencial biológico de crescimento devido a disfunções genéticas, ambientais ou, mais frequentemente, por insuficiência uteroplacentária crônica. Diferencia-se do feto Pequeno para a Idade Gestacional (PIG) constitucional, que é apenas geneticamente pequeno, porém perfeitamente saudável.",
+        "## 2. Riscos Clínicos do DMG Descompensado\nA hiperglicemia materna resulta em hiperinsulinemia fetal crônica, desencadeando diversas complicações:"
+      ],
+      "status": "ok",
+      "elapsed_seconds": 29.053277800005162,
+      "scores": {
+        "context_precision": null,
+        "context_recall": 1.0,
+        "faithfulness": null,
+        "response_relevancy": null
+      },
+      "errors": {
+        "context_precision": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 9h27m12.327654106s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.6-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34032s'}]}}]",
+        "faithfulness": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.6-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 55.397704419s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}]",
+        "response_relevancy": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.6-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 53.056329313s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.6-flash', 'location': 'global'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '53s'}]}}]"
+      }
+    },
+    {
+      "id": "q003",
+      "question": "Para que serve o plano de parto e com quem devo compartilhar minhas preferências?",
+      "reference": "O Plano de Parto é um meio de comunicação entre a gestante e a equipe que a atende.",
+      "source_document": "plano_de_parto.md",
+      "supporting_passages": [
+        "O Plano de Parto é um documento legal e terapêutico recomendado pela Organização Mundial da Saúde (OMS) e pelo Ministério da Saúde. Ele serve como um canal de comunicação formal entre a gestante, seu/sua acompanhante e a equipe hospitalar, expressando as preferências da mulher em relação às intervenções médicas durante o trabalho de parto, parto e pós-parto imediato."
+      ],
+      "category": "simple",
+      "response": "O **Plano de Parto** serve como um documento legal e terapêutico que funciona como um canal formal de comunicação entre você (gestante), seus acompanhantes e a equipe de saúde. O seu objetivo principal é expressar suas preferências, desejos e limites em relação às intervenções médicas durante o trabalho de parto, parto e puerpério, garantindo uma experiência positiva na gestação conforme preconizado pela Organização Mundial da Saúde (OMS).\n\nDeve compartilhar suas preferências com:\n*   A equipe obstétrica do Hospital Universitário da USP.\n*   O seu(sua) acompanhante de escolha.\n*   Enfermeiras e profissionais que farão parte do seu cuidado no pré-natal, parto e puerpério.\n\nÉ importante ressaltar que o plano é um guia flexível. Situações de emergência exigem intervenções rápidas que podem divergir do plano original para garantir a segurança da mãe e do bebê.\n\n> ⚠️ *Este agente serve como ferramenta de suporte baseada em protocolos. A avaliação clínica individualizada pelo médico assistente é soberana e indispensável.*",
+      "retrieved_contexts": [
+        "> ⚠️ **Nota de Segurança Médica:** O plano de parto é um guia flexível. Situações de emergência (como descolamento prematuro de placenta, sofrimento fetal agudo ou hemorragia pós-parto) exigem intervenções rápidas que podem divergir do plano original para garantir a segurança da mãe e do bebê.",
+        "O **Plano de Parto** é um documento legal e terapêutico recomendado pela Organização Mundial da Saúde (OMS) e pelo Ministério da Saúde. Ele serve como um canal de comunicação formal entre a gestante, seu/sua acompanhante e a equipe hospitalar, expressando as preferências da mulher em relação às intervenções médicas durante o trabalho de parto, parto e pós-parto imediato.",
+        "O **Plano de Parto** é um instrumento formal de comunicação entre a gestante, seus acompanhantes e a equipe de saúde do Hospital Universitário da USP. O objetivo é estabelecer os desejos, preferências e limites de intervenção para o trabalho de parto, parto e puerpério.",
+        "# Plano de Parto e Diretrizes Assistenciais: Maternidade HU-USP",
+        "# Plano de Parto: Diretrizes e Alinhamento de Expectativas",
+        "*   **Direito ao Acompanhante:** Garantia legal da presença do acompanhante de escolha da gestante durante o pré-natal, parto e puerpério.\n*   **Letramento em Saúde:** Desenvolvimento da capacidade da gestante de compreender, analisar e tomar decisões informadas sobre os cuidados à sua saúde.",
+        "Conforme preconizado pela Organização Mundial da Saúde (OMS), o acompanhamento pré-natal deve proporcionar uma **experiência positiva na gestação**, fundamentando-se nas seguintes condutas:",
+        "## 1. Informações da Visita e Participantes\n* **Público-Alvo:** Gestantes a partir da 28ª semana de gestação (7º mês).\n* **Acompanhantes:** Direito ao agendamento para a gestante e 1 (um) acompanhante.\n* **Condução:** Acompanhada por enfermeiras obstétricas da equipe do HU-USP.",
+        "É fundamental capacitar a gestante para que exerça papel ativo no processo gestacional e no parto, promovendo o envolvimento da família e da comunidade:"
+      ],
+      "status": "ok",
+      "elapsed_seconds": 26.794195300004503,
+      "scores": {
+        "context_precision": null,
+        "context_recall": 1.0,
+        "faithfulness": null,
+        "response_relevancy": null
+      },
+      "errors": {
+        "context_precision": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 9h26m51.057106589s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.6-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34011s'}]}}]",
+        "faithfulness": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 9h26m42.491325605s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34002s'}]}}]",
+        "response_relevancy": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.6-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 40.549718353s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '40s'}]}}]"
+      }
+    }
+  ],
+  "summary": {
+    "context_precision": {
+      "mean": 0.3333333333,
+      "valid_count": 1,
+      "error_count": 2
+    },
+    "context_recall": {
+      "mean": 1.0,
+      "valid_count": 3,
+      "error_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.29411764705882354,
+      "valid_count": 1,
+      "error_count": 2
+    },
+    "response_relevancy": {
+      "mean": 0.9149538179798443,
+      "valid_count": 1,
+      "error_count": 2
+    }
+  },
+  "run_status": "interrupted",
+  "requested_case_count": 5,
+  "interruption_reason": "Cota di?ria do Gemini esgotada (HTTP 429); execu??o interrompida antes de avaliar todos os casos."
+}

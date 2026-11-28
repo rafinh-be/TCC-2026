@@ -1,16 +1,30 @@
 {
-    "deslocamento_prematuro_placenta.md": 1789259976.8113098,
-    "diabetes_gestacional.md": 1789259976.8143094,
-    "hemorragia_pos_parto.md": 1789259976.8153105,
-    "hemorragia_primeiro_trimestre.md": 1789259976.8153105,
-    "infeccao_trato_urinario.md": 1789259976.8153105,
-    "plano_de_parto.md": 1789259976.8163178,
-    "plano_de_parto_hu.md": 1789259976.8173115,
-    "pos_parto_hu.md": 1789259976.818311,
-    "pre_eclampsia.md": 1789259976.818311,
-    "restricao_crescimento_fetal.md": 1789259976.818311,
-    "ruptura_prematura_membranas.md": 1789259976.8193111,
-    "toxoplasmose_gestacional.md": 1789259976.8203106,
-    "trabalho_parto_prematuro.md": 1789259976.8213108,
-    "visita_monitorada_hu.md": 1789259976.8213108
+    "embedding": {
+        "provider": "sentence-transformers",
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "chunking": {
+        "strategy": "window",
+        "size": 500,
+        "overlap": 100,
+        "clean_latex": false
+    },
+    "files": {
+        "abordagem_pre_natal.md": 1793156687.7064953,
+        "causas_obito_materno_e_prematuridade.md": 1793156687.708011,
+        "deslocamento_prematuro_placenta.md": 1793156687.7090206,
+        "diabetes_gestacional.md": 1793156687.7110183,
+        "hemorragia_pos_parto.md": 1793156687.7120173,
+        "hemorragia_primeiro_trimestre.md": 1793156687.7130172,
+        "infeccao_trato_urinario.md": 1793156687.7140167,
+        "plano_de_parto.md": 1793156687.7150166,
+        "plano_de_parto_hu.md": 1793156687.7160208,
+        "pos_parto_hu.md": 1793156687.7171063,
+        "pre_eclampsia.md": 1793156687.718106,
+        "restricao_crescimento_fetal.md": 1793156687.7191062,
+        "ruptura_prematura_membranas.md": 1793156687.7201047,
+        "toxoplasmose_gestacional.md": 1793156687.7221038,
+        "trabalho_parto_prematuro.md": 1793156687.7231064,
+        "visita_monitorada_hu.md": 1793156687.7241056
+    }
 }
