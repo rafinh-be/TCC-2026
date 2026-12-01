@@ -1,0 +1,37 @@
+{
+  "version": "93e06036",
+  "phase": "preliminar",
+  "kind": "baseline",
+  "provider": "ollama",
+  "model": "ollama qwen2.5:7b",
+  "chunking": "paragraph",
+  "main_args": [],
+  "worktree": "/Users/rafa.bertao/dev/rafa/TCC-2026/.worktrees/evolucao/01-baseline-93e06036",
+  "testset": "/Users/rafa.bertao/dev/rafa/TCC-2026/database/evaluation/evolucao-versoes/perguntas-origin-RAGAS.json",
+  "results": [
+    {
+      "id": "q002",
+      "question": "O que é a diabetes gestacional?",
+      "category": "simple",
+      "started_at": "2026-11-29T01:06:41.969255+00:00",
+      "finished_at": "2026-11-29T01:08:12.136401+00:00",
+      "log": "/Users/rafa.bertao/dev/rafa/TCC-2026/database/evaluation/evolucao-versoes/execucao/logs/preliminar/93e06036-q002-20261129T010641969074Z.log",
+      "worker_code": 0,
+      "status": "ok",
+      "error": null,
+      "response": "**Resumo Clínico Direto:**\nA **Diabetes Mellitus Gestacional (DMG)** é uma condição de intolerância aos carboidratos que aparece durante a gestação, causada pelo aumento dos hormônios que reduzem a ação da insulina na mãe, produzidos pela placenta.\n\n---\n\n### Passo 1: Rastreio para a DMG\n* **Glicemia de Jejum:** Normal (menor que 92 mg/dL) ou suspeita (entre 92 mg/dL e 125 mg/dL).\n* **Glicemia de Jejum Suspeita:** Entre 92 mg/dL e 125 mg/dL, a paciente deve fazer o **Teste Oral de Tolerância à Glicose (TOTG)** entre 24 e 28 semanas.\n\n---\n\n### Critérios / Parâmetros Técnicos:\n- **Jejum:** A glicemia de jejum é realizada entre 7:00 e 9:00 da manhã, após pelo menos 8 horas sem ingestão de alimentos.\n- **Glicemia de Jejum Suspeita:** Um valor entre 92 mg/dL e 125 mg/dL indica um resultado suspeito.\n- **Teste Oral de Tolerância à Glicose (TOTG):** Este teste envolve a ingestão de uma solução contendo glicose e a realização de medições de glicemia a intervalos específicos para avaliar a resposta do organismo.\n\n---\n\n**Conduta Recomendada:**\nSe a glicemia de jejum indicar um valor suspeito (entre 92 mg/dL e 125 mg/dL), a paciente deve fazer o **Teste Oral de Tolerância à Glicose (TOTG)** entre 24 e 28 semanas de gestação.\n\n---\n\n**Sinal de Alerta (Se aplicável):**\nA DMG pode aumentar o risco de complicações para a gestante e o bebê, como prematuridade, macrossomia e problemas respiratórios. Portanto, é importante seguir as orientações do médico para monitorar e controlar a condição.\n\n---\n\n**Isenção de Responsabilidade Médica:**\nEste agente serve como ferramenta de suporte baseada em protocolos. A avaliação clínica individualizada pelo médico assistente é soberana e indispensável.",
+      "retrieved_contexts": null,
+      "context_status": "unavailable",
+      "sources": null,
+      "context_granularity": "unavailable",
+      "attempts": 1,
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
