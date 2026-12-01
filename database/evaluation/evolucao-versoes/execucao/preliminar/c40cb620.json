@@ -1,0 +1,46 @@
+{
+  "version": "c40cb620",
+  "phase": "preliminar",
+  "kind": "context-string",
+  "provider": "gemini",
+  "model": "gemini-3.6-flash",
+  "chunking": "paragraph",
+  "main_args": [
+    "--provider",
+    "gemini"
+  ],
+  "worktree": "/Users/rafa.bertao/dev/rafa/TCC-2026/.worktrees/evolucao/03-gemini-c40cb620/backend",
+  "testset": "/Users/rafa.bertao/dev/rafa/TCC-2026/database/evaluation/evolucao-versoes/perguntas-origin-RAGAS.json",
+  "results": [
+    {
+      "id": "q002",
+      "question": "O que é a diabetes gestacional?",
+      "category": "simple",
+      "started_at": "2026-11-29T01:09:08.827709+00:00",
+      "finished_at": "2026-11-29T01:11:24.318853+00:00",
+      "log": "/Users/rafa.bertao/dev/rafa/TCC-2026/database/evaluation/evolucao-versoes/execucao/logs/preliminar/c40cb620-q002-20261129T010908827647Z.log",
+      "worker_code": 0,
+      "status": "ok",
+      "error": null,
+      "response": "O **Diabetes Mellitus Gestacional (DMG)** é definido como uma intolerância aos carboidratos de gravidade variável, que é diagnosticada ou iniciada durante a gestação atual. \n\nEsse quadro ocorre devido ao aumento de hormônios produzidos pela placenta (como o lactogênio placentário humano), que reduzem a ação da insulina no corpo da mãe, gerando um estado de resistência insulínica.\n\n⚠️ *Este agente serve como ferramenta de suporte baseada em protocolos. A avaliação clínica individualizada pelo médico assistente é soberana e indispensável.*",
+      "retrieved_contexts": [
+        "---\n\nO **Diabetes Mellitus Gestacional (DMG)** é definido como uma intolerância aos carboidratos de gravidade variável, com início ou primeiro reconhecimento diagnosticado durante a gestação atual. Decorre do aumento dos hormônios contrarreguladores da insulina produzidos pela placenta (como o lactogênio placentário humano), gerando resistência insulínica na mãe.\n\n---\n\n### Passo 1: Glicemia de Jejum no 1º Trimestre\n* **Menor que 92 mg/dL:** Normal. Segue para o Teste Oral de Tolerância à Glicose (TOTG) entre 24 e 28 semanas.\n* **Entre 92 mg/dL e 125 mg/dL:** Diagnóstico confirmado de **Diabetes Gestacional (DMG)**.\n* **Maior ou igual a 126 mg/dL:** Diagnóstico de Diabetes Mellitus Pré-gestacional (Overt Diabetes).\n\n---\n\n# Diabetes Mellitus Gestacional (DMG): Rastreio e Conduta\n\n---\n\n* **Reavaliação Pós-Parto:** Toda mulher com diagnóstico de DMG deve realizar um novo TOTG 75g entre **6 e 12 semanas após o parto** (fora do estado gravídico) para avaliar se houve resolução do quadro ou se ela evoluiu para Pré-diabetes ou Diabetes Tipo 2.\n\n---\n\n## 1. Rastreamento e Critérios Diagnósticos\nDe acordo com as diretrizes da FEBRASGO e da Sociedade Brasileira de Diabetes (SBD), o rastreio deve ser universal e inicia-se logo na primeira consulta de pré-natal.\n\n---\n\n## 4. Cuidados Pós-Parto\nApós o descolamento da placenta, os níveis hormonais caem drasticamente e a resistência insulínica diminui. A medicação para diabetes costuma ser suspensa imediatamente no pós-parto, mantendo-se o rastreio na enfermaria.\n\n---\n\n### Passo 2: TOTG 75g (Entre 24 e 28 semanas de gestação)\nPara gestantes que tiveram glicemia de jejum inicial normal, realiza-se o teste de sobrecarga com 75g de glicose dextrosol. O diagnóstico de DMG é firmado se **pelo menos um** dos valores abaixo for atingido ou ultrapassado:\n\n---\n\nA **Restrição de Crescimento Fetal (RCF)** ocorre quando o feto não atinge o seu potencial biológico de crescimento devido a disfunções genéticas, ambientais ou, mais frequentemente, por insuficiência uteroplacentária crônica. Diferencia-se do feto Pequeno para a Idade Gestacional (PIG) constitucional, que é apenas geneticamente pequeno, porém perfeitamente saudável.\n\n---\n\n### Quadro Clínico e Diagnóstico:\n* Sangramento vaginal em \"suco de ameixa\", útero maior do que o esperado para a idade gestacional, hiperêmese gravídica grave e desenvolvimento precoce de pré-eclâmpsia (antes de 20 semanas).\n* **Beta-hCG:** Valores massivamente elevados, frequentemente > 100.000 mUI/mL.\n* **USG Transvaginal:** Imagem em \"tempestade de neve\" ou \"em cachos de uva\" na mola completa."
+      ],
+      "context_status": "captured",
+      "sources": [
+        "Diabetes Mellitus Gestacional (DMG): Rastreio e Conduta",
+        "Hemorragia do Primeiro Trimestre: Abortamento, Ectópica e Mola",
+        "Restrição de Crescimento Fetal (RCF) e Insuficiência Placentária"
+      ],
+      "context_granularity": "joined_prompt_context",
+      "attempts": 1,
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
